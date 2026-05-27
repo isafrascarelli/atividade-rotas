@@ -1,0 +1,19 @@
+.card {
+  background-color: #2b2b2b;
+  color: white;
+  width: 280px;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  border: 1px solid #d4af37;
+}
+
+.card h2 {
+  color: #d4af37;
+  margin-bottom: 15px;
+}

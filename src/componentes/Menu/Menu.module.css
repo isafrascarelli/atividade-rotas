@@ -1,0 +1,42 @@
+.menu{
+    background-color: #000000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.logoArea{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logoArea img{
+    width: 85px;
+}
+
+.logoArea h2{
+    color: #d4af37;
+    font-family: 'Cinzel', sans-serif;
+}
+
+.links{
+    display: flex;
+    gap: 25px;
+}
+
+.links a {
+  background-color: #740001;
+  color: white;
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 12px;
+  transition: 0.3s;
+  font-weight: bold;
+}
+
+.links a:hover {
+  background-color: #a00000;
+  transform: scale(1.05);
+}

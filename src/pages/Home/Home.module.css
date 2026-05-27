@@ -1,0 +1,38 @@
+.home {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  padding: 60px;
+  color: rgb(255, 255, 255);
+  background-color: #121212;
+  animation: aparecer 0.7s ease;
+}
+
+.home img {
+  width: 500px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+.home h2 {
+  color: #d4af37;
+  margin-bottom: 20px;
+  font-family: 'Cinzel', serif;
+}
+
+.home p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

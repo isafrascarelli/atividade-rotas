@@ -1,0 +1,16 @@
+.cabecalho{
+    background-color:#740001;
+    padding: 60px;
+    text-align: center;
+    color: white;
+    font-family: 'Cinzel', sans-serif;
+    padding-top: 30px;
+}
+
+.cabecalho h1 {
+  background-color: rgba(0, 0, 0, 0.5);
+  display: inline-block;
+  padding: 10px 30px;
+  border-radius: 20px;
+  margin-top: 30px;
+}
